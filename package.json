@@ -1,0 +1,22 @@
+{
+  "name": "learnharness-tr-plugin",
+  "private": true,
+  "type": "module",
+  "version": "0.2.3",
+  "license": "MIT",
+  "description": "Community Turkish language pack plugin for LearnHarness (DOM UI translation + Turkish agent teaching instructions + coverage report).",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test tests/*.test.ts",
+    "install:local": "npm run build && node scripts/install-local.mjs",
+    "pack:release": "npm run build && node scripts/pack-release.mjs"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "esbuild": "^0.25.0",
+    "linkedom": "^0.18.13",
+    "tsx": "^4.19.0",
+    "typescript": "^5.8.0"
+  }
+}
